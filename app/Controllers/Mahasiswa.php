@@ -39,11 +39,29 @@ class Mahasiswa
 
     public function edit_data()
     {
+        if (!isset($_GET["i"])) {
+            $this->index();
+        }
+        $id = $_GET["i"];
+        $rs = $this->mhs->lihatDataDetail($id);
+        require_once "app/Views/mhsUpdate.php";
+    }
+    public function update_data()
+    {
         $id = $_POST["id"];
         $nim = $_POST["nim"];
         $nama = $_POST["nama"];
 
+        //penyimpanan data ke model
         $this->mhs->editData($id, $nim, $nama);
         $this->index(); //controller dikembalikan ke method index setelah selesai mengakses method ini.
+    }
+    public function delete_data()
+    {
+        if (!isset($_GET["i"])) {
+            $this->index();
+        }
+        $this->mhs->hapusData($_GET["i"]);
+        $this->index();
     }
 }

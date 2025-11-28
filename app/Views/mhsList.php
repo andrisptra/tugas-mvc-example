@@ -21,10 +21,10 @@
               $list["nim"] .
               "</td><td>" .
               $list["nama"] .
-              '</td> <td><a href="/mvc-example/?act=edit_data&i=' .
+              '</td> <td><a href="/mvc-example/?act=edit-data&i=' .
               $list["id"] .
               '">Edit</a></td>' .
-              '<td><a href="/mvc-example/?act=tampil-data&i=' .
+              '<td><a href="/mvc-example/?act=hapus-data&i=' .
               $list["id"] .
               '">Delete</a></td>' .
               "	</tr> ";

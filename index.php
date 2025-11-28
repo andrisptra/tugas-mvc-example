@@ -30,6 +30,13 @@ if (!isset($_GET["act"])) {
             break;
         case "edit-data":
             $controller->edit_data();
+            break;
+        case "update-data":
+            $controller->update_data();
+            break;
+        case "hapus-data":
+            $controller->delete_data();
+            break;
         default:
             $controller->index();
             break;

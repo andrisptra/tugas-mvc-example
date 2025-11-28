@@ -46,6 +46,7 @@ class Model_mhs
         );
         $rs->execute([$nim, $nama, $id]);
     }
+
     public function hapusData($id)
     {
         $rs = $this->dbh->prepare("DELETE FROM mahasiswa WHERE id=?");
