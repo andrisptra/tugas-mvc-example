@@ -11,14 +11,24 @@
 				<div class="col-md-4"><h3>Data Mahasiswa</h3>
 					<table class="table table-responsive table-bordered table-striped">
 						<tr><td>No</td><td>NIM</td><td>Nama</td></tr>
-						<?php 
-
-							foreach ($rs as $mahasiswa => $list)
-							{
-								echo '<tr><td><a href="?act=tampil-data&i='.$list['id'].'">'.$list['id'].'</a></td><td>'.$list['nim'].'</td><td>'.$list['nama'].'</td></tr>';
-							}
-
-						?>
+						<?php foreach ($rs as $mahasiswa => $list) {
+          echo '<tr>
+            <td><a href="?act=tampil-data&i=' .
+              $list["id"] .
+              '">' .
+              $list["id"] .
+              "</a></td><td>" .
+              $list["nim"] .
+              "</td><td>" .
+              $list["nama"] .
+              '</td> <td><a href="/mvc-example/?act=edit_data&i=' .
+              $list["id"] .
+              '">Edit</a></td>' .
+              '<td><a href="/mvc-example/?act=tampil-data&i=' .
+              $list["id"] .
+              '">Delete</a></td>' .
+              "	</tr> ";
+      } ?>
 					</table>
 				</div>
 				<div class="col-md-4">&nbsp;</div>
