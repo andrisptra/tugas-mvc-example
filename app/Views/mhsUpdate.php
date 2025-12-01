@@ -9,8 +9,12 @@
 			<div class="col-md-12">
 				<div class="col-md-4">&nbsp;</div>
 				<div class="col-md-4"><h3>Isikan data Anda di sini</h3>
-					<form method="post" action="/mvc-example/?act=simpan">
+					<form method="post" action="/mvc-example/?act=update-data">
 					  <div class="form-group">
+						 <label for="exampleInputId">ID</label>
+			            <input type="text" class="form-control" id="exampleInputId" name="id" value="<?= $rs[
+                   "id"
+               ] ?>" placeholder="NIM">
 					    <label for="exampleInputNim">NIM</label>
 					    <input type="text" class="form-control" id="exampleInputNim" name="nim" value="<?= $rs[
              "nim"
@@ -23,7 +27,7 @@
          ] ?>" placeholder="Nama">
 					  </div>
 
-					  <button type="submit" class="btn btn-default">Submit</button>
+					  <button type="submit" class="btn btn-primary">Submit</button>
 					</form>
 					<br/>
 					<a href="/mvc-example/?act=tampil-data">Lihat Hasil Input</a>

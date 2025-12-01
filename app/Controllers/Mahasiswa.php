@@ -62,6 +62,7 @@ class Mahasiswa
             $this->index();
         }
         $this->mhs->hapusData($_GET["i"]);
-        $this->index();
+        header("Location: /?act=tampil-data");
+        exit();
     }
 }
